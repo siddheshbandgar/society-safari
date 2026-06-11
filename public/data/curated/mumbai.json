@@ -1,0 +1,40 @@
+{
+  "excludeIds": ["way/956689179", "way/1149339606"],
+  "societies": {
+    "way/102532647": {
+      "builder": "Hiranandani Group",
+      "year": 2004,
+      "amenities": ["Clubhouse", "High Street", "Schools", "Hospital", "Gardens"],
+      "blurb": "Hiranandani Estate, Thane — a neo-classical mini-city where every building looks like it studied abroad in Rome."
+    },
+    "way/796895511": {
+      "builder": "Lokhandwala Builders",
+      "year": 1985,
+      "amenities": ["Market Street", "Gardens", "Banquet Halls"],
+      "blurb": "Lokhandwala Complex, Andheri West — Bollywood's unofficial dormitory. Every auto driver has a celebrity-spotting story from here."
+    },
+    "way/373952206": {
+      "builder": "Thakur Group",
+      "year": 1990,
+      "amenities": ["Schools", "College", "Market", "Gardens"],
+      "blurb": "Thakur Complex, Kandivali East — so self-sufficient that residents measure distances in 'inside Thakur' and 'outside Thakur'."
+    },
+    "way/915298550": {
+      "builder": "Lodha Group",
+      "year": 2022,
+      "amenities": ["Clubhouse", "Pool", "Forest Walk", "Sports Courts"],
+      "blurb": "Lodha Amara, Thane — 40+ towers and a private 'forest walk', because Mumbai decided nature should also be gated."
+    },
+    "way/151468450": {
+      "builder": "Oberoi Realty",
+      "year": 2024,
+      "amenities": ["Grand Clubhouse", "Pool", "Sky Decks"],
+      "blurb": "Sky City, Borivali East — towers tall enough that the upper floors get weather updates before the lobby does."
+    },
+    "way/235950479": {
+      "year": 1988,
+      "amenities": ["Gardens", "Temple", "Shopping Lane"],
+      "blurb": "Vrindavan Society, Thane — one of Asia's largest housing societies, and allegedly home to a friendly ghost on bus route 700. Residents are unbothered."
+    }
+  }
+}

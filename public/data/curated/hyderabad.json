@@ -1,0 +1,41 @@
+{
+  "excludeIds": [],
+  "societies": {
+    "way/975084201": {
+      "builder": "My Home Group",
+      "year": 2022,
+      "amenities": ["Clubhouse", "Pool", "Sports Courts"],
+      "blurb": "My Home Avatar, Narsingi — part of the My Home empire quietly assembling a skyline monopoly over west Hyderabad."
+    },
+    "way/129532495": {
+      "builder": "IJM (Malaysia) consortium",
+      "year": 2008,
+      "amenities": ["Township Layout", "Schools", "Parks"],
+      "blurb": "Malaysian Township, KPHB — built with Malaysian collaboration, which residents mention roughly once per conversation."
+    },
+    "way/626630204": {
+      "builder": "Lanco Group",
+      "year": 2012,
+      "amenities": ["Clubhouse", "Pool", "Hilltop Views"],
+      "blurb": "Lanco Hills, Manikonda — towers on a hill with views of Golconda on one side and traffic on the other."
+    },
+    "way/625059529": {
+      "builder": "Aparna Constructions",
+      "year": 2018,
+      "amenities": ["Clubhouse", "Pool", "Indoor Courts"],
+      "blurb": "Aparna CyberZon, Nallagandla — twenty towers of techies within ping distance of the Financial District."
+    },
+    "way/1120726011": {
+      "builder": "Rajapushpa Properties",
+      "year": 2021,
+      "amenities": ["Villas", "Clubhouse", "Tree Avenues"],
+      "blurb": "Rajapushpa Greendale, Tellapur — 80+ villas where every house has a lawn and every lawn has opinions about the neighbour's lawn."
+    },
+    "way/374427716": {
+      "builder": "Lodha Group",
+      "year": 2019,
+      "amenities": ["Sky Lounge", "Pool", "Concierge"],
+      "blurb": "Lodha Belleza, Kukatpally — Mumbai-style luxury towers that came to Hyderabad and learned to love biryani."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "excludeIds": [
+    "way/95806124",
+    "way/1304318367",
+    "way/234755869",
+    "way/60980789",
+    "way/234757470"
+  ],
+  "societies": {
+    "way/1041857745": {
+      "builder": "Paranjape Schemes",
+      "year": 2015,
+      "amenities": ["Clubhouse", "Pool", "School", "High Street", "Sports Arena"],
+      "blurb": "A township inside the Hinjewadi IT SEZ — half the residents can walk to work, the other half brag about it."
+    },
+    "way/466981880": {
+      "builder": "Magarpatta Township Dev.",
+      "year": 2008,
+      "amenities": ["Aditi Garden", "Clubhouse", "Cycling Tracks"],
+      "blurb": "Part of Magarpatta City — the legendary township built by 120 farmer families who pooled their land and became developers."
+    },
+    "way/971355917": {
+      "builder": "Shapoorji Pallonji",
+      "year": 2021,
+      "amenities": ["Clubhouse", "Pool", "Amphitheatre", "Cricket Pitch"],
+      "blurb": "Joyville Hinjewadi — engineered by the same group that built the Taj Mahal Palace hotel. The society AGMs are less luxurious."
+    },
+    "way/466978318": {
+      "year": 2014,
+      "amenities": ["Clubhouse", "Pool", "Gym"],
+      "blurb": "One North, Hadapsar — where the towers are named like startups and the rents move like their valuations."
+    },
+    "way/1300653778": {
+      "builder": "Puravankara",
+      "year": 2023,
+      "amenities": ["Clubhouse", "Pool", "Riverside Deck"],
+      "blurb": "Purva Silversands, Mundhwa — close enough to Koregaon Park to claim the pincode at parties."
+    },
+    "way/1087374710": {
+      "builder": "Kalpataru",
+      "year": 2019,
+      "amenities": ["Clubhouse", "Pool", "Kids Zone"],
+      "blurb": "Kalpataru Splendour, Wakad — seven towers standing in formation like they're posing for the brochure."
+    }
+  }
+}

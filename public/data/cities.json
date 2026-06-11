@@ -1,0 +1,36 @@
+{
+  "cities": [
+    {
+      "id": "mumbai",
+      "name": "Mumbai",
+      "tagline": "Maximum city, maximum towers",
+      "center": [72.8777, 19.076],
+      "zoom": 11.2,
+      "bbox": [18.89, 72.77, 19.28, 73.03]
+    },
+    {
+      "id": "pune",
+      "name": "Pune",
+      "tagline": "Societies, software & misal pav",
+      "center": [73.8567, 18.5204],
+      "zoom": 11.4,
+      "bbox": [18.4, 73.65, 18.65, 74.0]
+    },
+    {
+      "id": "bangalore",
+      "name": "Bangalore",
+      "tagline": "Gated enclaves of the Silicon Plateau",
+      "center": [77.5946, 12.9716],
+      "zoom": 11.2,
+      "bbox": [12.8, 77.45, 13.15, 77.8]
+    },
+    {
+      "id": "hyderabad",
+      "name": "Hyderabad",
+      "tagline": "Biryani, baolis & sky-high blocks",
+      "center": [78.4867, 17.385],
+      "zoom": 11.2,
+      "bbox": [17.2, 78.2, 17.6, 78.65]
+    }
+  ]
+}
