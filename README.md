@@ -1,5 +1,7 @@
 # 🧭 Society Safari
 
+**Play it: https://siddheshbandgar.github.io/society-safari/**
+
 A fun 3D explorer for India's gated communities. Pick a city — Mumbai, Pune, Bangalore or Hyderabad — fly in on a 3D map, and discover housing societies like locations in a game: click to collect their trading cards, climb the leaderboards, and battle societies head-to-head.
 
 ## Features
