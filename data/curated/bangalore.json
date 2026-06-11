@@ -1,0 +1,58 @@
+{
+  "excludeIds": [],
+  "societies": {
+    "way/1068799664": {
+      "builder": "Prestige Group",
+      "year": 2025,
+      "units": 7000,
+      "amenities": ["Mega Clubhouse", "Pools", "Retail Plaza", "Sports Arena"],
+      "blurb": "The Prestige City, Sarjapur — a 180-acre answer to the question 'what if a society had its own traffic?'"
+    },
+    "way/266310354": {
+      "builder": "Prestige Group",
+      "year": 2019,
+      "units": 3697,
+      "amenities": ["Clubhouse", "Lakeside Promenade", "Themed Gardens"],
+      "blurb": "Prestige Lakeside Habitat, Varthur — Disney-inspired architecture, which makes the monsoon potholes outside feel extra villainous."
+    },
+    "way/122737532": {
+      "builder": "Prestige Group",
+      "year": 2010,
+      "units": 3002,
+      "amenities": ["Clubhouse", "Forum Mall Next Door", "Sports Complex"],
+      "blurb": "Prestige Shantiniketan, Whitefield — apartments, offices and a mall in one campus. Some residents' commute is an elevator ride."
+    },
+    "way/1069600855": {
+      "builder": "Brigade Group",
+      "year": 2024,
+      "amenities": ["Clubhouse", "Co-working", "Amphitheatre"],
+      "blurb": "Brigade Cornerstone Utopia, Varthur — named Utopia with complete confidence. The waitlist for the badminton court suggests otherwise."
+    },
+    "way/963384967": {
+      "builder": "Sobha Ltd",
+      "year": 2021,
+      "units": 6500,
+      "amenities": ["Clubhouses", "Pools", "Cricket Nets"],
+      "blurb": "Sobha Dream Acres, Panathur — towers named after world forests, built at a scale that needed its own internal bus stop energy."
+    },
+    "relation/14015120": {
+      "builder": "Adarsh Developers",
+      "year": 2012,
+      "amenities": ["Villas + Towers", "Clubhouse", "Tree-lined Avenues"],
+      "blurb": "Adarsh Palm Retreat, Bellandur — villas for the founders, apartments for their engineers, and lake-view balconies for the lucky."
+    },
+    "way/1050475169": {
+      "builder": "Total Environment",
+      "year": 2023,
+      "amenities": ["Garden in Every Home", "Clubhouse", "Music Rooms"],
+      "blurb": "'In That Quiet Earth', Hennur — yes, the society is named after a Genesis track, and every flat comes with its own garden. Peak Bangalore."
+    },
+    "way/732232686": {
+      "builder": "Embassy Group",
+      "year": 2017,
+      "units": 467,
+      "amenities": ["Sky Lounge", "Concierge", "Infinity Pool"],
+      "blurb": "Embassy Lake Terraces, Hebbal — nine towers of serious luxury where even the pigeons seem better dressed."
+    }
+  }
+}
