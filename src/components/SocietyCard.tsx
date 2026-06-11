@@ -63,12 +63,13 @@ export default function SocietyCard({ feature, isNew, onClose }: Props) {
   const p = feature.properties;
   const color = RARITY_COLORS[p.rarity];
   const facts = funFacts(p);
+  const [lng, lat] = centroidOf(feature);
+  const mapsUrl = `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}&destination_place_id=${encodeURIComponent(p.name)}`;
 
   const [photos, setPhotos] = useState<Photo[] | null>(null);
   useEffect(() => {
     let alive = true;
     setPhotos(photoCache.get(p.id) ?? null);
-    const [lng, lat] = centroidOf(feature);
     fetchNearbyPhotos(p.id, lng, lat)
       .then((ph) => alive && setPhotos(ph))
       .catch(() => alive && setPhotos([]));
@@ -160,6 +161,15 @@ export default function SocietyCard({ feature, isNew, onClose }: Props) {
           ))}
         </div>
       )}
+
+      <a
+        href={mapsUrl}
+        target="_blank"
+        rel="noreferrer"
+        className="maps-link"
+      >
+        📍 Navigate in Google Maps
+      </a>
 
       <div className="card-footer">
         Data: © OpenStreetMap contributors{p.curated ? " + curated" : ""} · numbers marked est. are
