@@ -44,13 +44,12 @@ button {
 
 /* ---------- start screen ---------- */
 
+/* center via margin:auto (not align/justify) so tall content stays scrollable */
 .start-screen {
   position: absolute;
   inset: 0;
   z-index: 30;
   display: flex;
-  align-items: center;
-  justify-content: center;
   background:
     radial-gradient(ellipse at 20% 10%, rgba(52, 211, 153, 0.12), transparent 50%),
     radial-gradient(ellipse at 80% 90%, rgba(192, 132, 252, 0.12), transparent 50%),
@@ -61,6 +60,7 @@ button {
 
 .start-inner {
   max-width: 880px;
+  margin: auto;
   text-align: center;
   animation: rise 0.7s ease both;
 }
