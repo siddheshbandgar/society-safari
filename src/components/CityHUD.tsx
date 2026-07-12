@@ -3,6 +3,7 @@ import type { City, SocietyCollection, SocietyFeature } from "../lib/types";
 import { RARITY_COLORS } from "../lib/funFacts";
 import { rankFor } from "../lib/progress";
 import { currentObjective } from "../lib/objectives";
+import { share, progressShareText } from "../lib/share";
 
 const fmt = (n: number) => new Intl.NumberFormat("en-IN").format(Math.round(n));
 
@@ -129,6 +130,13 @@ export default function CityHUD({
           </button>
           <button className="hud-btn" onClick={onToggleSound} title="Toggle sound">
             {soundOn ? "🔊" : "🔇"}
+          </button>
+          <button
+            className="hud-btn"
+            onClick={() => share(progressShareText(city.name, found, total, rank.title, rank.emoji))}
+            title="Share your progress on X"
+          >
+            𝕏
           </button>
         </div>
       </div>

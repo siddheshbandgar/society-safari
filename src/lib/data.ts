@@ -46,6 +46,21 @@ export async function loadCity(cityId: string): Promise<SocietyCollection> {
   return fc;
 }
 
+/** Padded [w, s, e, n] bbox of a polygon, for aerial imagery requests. */
+export function bboxOf(feature: { geometry: Polygon }, padRatio = 0.25): [number, number, number, number] {
+  const ring = feature.geometry.coordinates[0];
+  let w = Infinity, s = Infinity, e = -Infinity, n = -Infinity;
+  for (const [x, y] of ring) {
+    if (x < w) w = x;
+    if (x > e) e = x;
+    if (y < s) s = y;
+    if (y > n) n = y;
+  }
+  const padX = (e - w) * padRatio || 0.002;
+  const padY = (n - s) * padRatio || 0.002;
+  return [w - padX, s - padY, e + padX, n + padY];
+}
+
 export function centroidOf(feature: { geometry: Polygon }): [number, number] {
   const ring = feature.geometry.coordinates[0];
   let x = 0,
